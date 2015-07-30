@@ -1,6 +1,6 @@
 ## Part 1
 1. What's the different in the routing between this application and the previous application?
-The ahttps://github.com/KevGitHubNet/BookService/wiki/Home/_edit#pp talks with the server through AJAX to get a JSON response.
+The app talks with the server through AJAX to get a JSON response.
 2. Which region did you select for hosting your application? 
 WebApi???
 
