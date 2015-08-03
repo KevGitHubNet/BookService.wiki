@@ -50,3 +50,5 @@ navigation properties
 
     5. What problems are caused by Circular References? 
 
+A circular object graph is created which creates a problem when serializing the models. An error is thrown with the JSON and XML formatter.
+
