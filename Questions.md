@@ -43,10 +43,11 @@ The Include method for Eager loading.
 
     3. What columns are used to create relationships between tables?
 
-navigation properties
+The ID columns.
 
     4. How does Entity Framework map key relationships? What are the Model object properties?
 
+navigation entities
 
     5. What problems are caused by Circular References? 
 
