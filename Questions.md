@@ -58,3 +58,7 @@ A circular object graph is created which creates a problem when serializing the 
     2. What does the Reference() method do?
     3. What does the Include() method do?
 
+## Part 6
+    1. What ko function manages the details binding?
+    2. How does the code know whether or not to display details?
+    3. When does the application load the book details? What action triggers the loading?
