@@ -32,3 +32,21 @@ The Seed method.
 
 AddorUpdate
 
+## Part 4   
+    1. Describe how you display SQL queries in the debug console.
+
+Add the following code to the Context class: this.Database.Log = s => System.Diagnostics.Debug.WriteLine(s);
+
+    2. What method controls if related entities are loaded?
+
+The Include method for Eager loading.
+
+    3. What columns are used to create relationships between tables?
+
+navigation properties
+
+    4. How does Entity Framework map key relationships? What are the Model object properties?
+
+
+    5. What problems are caused by Circular References? 
+
