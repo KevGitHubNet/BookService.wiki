@@ -55,10 +55,20 @@ A circular object graph is created which creates a problem when serializing the 
 
 ## Part 5
     1. What does a SELECT statement do?
+
     2. What does the Reference() method do?
+
     3. What does the Include() method do?
 
 ## Part 6
-    1. What ko function manages the details binding?
-    2. How does the code know whether or not to display details?
-    3. When does the application load the book details? What action triggers the loading?
+    1. What does install-package do?
+
+It adds the Knockout files to the Scripts folder.
+
+    2. What is knockout.js?
+
+In Knockout, the observable class enables data-binding. When the contents of an observable change, the observable notifies all of the data-bound controls, so they can update themselves. (The observableArray class is the array version of observable.)
+    
+3. What is a view model?
+
+The view model is a JavaScript object that holds the models. The view model is a code abstraction of the UI. It has no knowledge of the HTML representation. Instead, it represents abstract features of the view, such as "a list of books".
