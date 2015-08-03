@@ -49,7 +49,12 @@ The ID columns.
 
 navigation entities
 
-    5. What problems are caused by Circular References? 
+    5. What problems are caused by Circular References?  
 
 A circular object graph is created which creates a problem when serializing the models. An error is thrown with the JSON and XML formatter.
+
+## Part 5
+    1. What does a SELECT statement do?
+    2. What does the Reference() method do?
+    3. What does the Include() method do?
 
