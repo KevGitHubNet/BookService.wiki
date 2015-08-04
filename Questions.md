@@ -69,6 +69,23 @@ It adds the Knockout files to the Scripts folder.
 
 In Knockout, the observable class enables data-binding. When the contents of an observable change, the observable notifies all of the data-bound controls, so they can update themselves. (The observableArray class is the array version of observable.)
     
-3. What is a view model?
+   3. What is a view model?
 
 The view model is a JavaScript object that holds the models. The view model is a code abstraction of the UI. It has no knowledge of the HTML representation. Instead, it represents abstract features of the view, such as "a list of books".
+
+## Part 7
+    1. What attribute makes one way data binding?
+
+
+
+    2. What attribute creates a list of elements?
+
+
+
+    3. What URL does the javascript use to load the data from the server? What method is called in your server code?
+
+
+api/books is called to load the data. GET method
+
+
+   
